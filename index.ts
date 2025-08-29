@@ -1,0 +1,3 @@
+(async () => {
+    alert("index.ts")
+})();
